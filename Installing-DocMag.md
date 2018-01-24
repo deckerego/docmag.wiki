@@ -22,3 +22,9 @@ locally on port 1080.
 
 docidx indexes files within Elasticsearch and prepares them for display - this is the 
 process that feeds docmag. More info is available at https://github.com/deckerego/docidx
+
+## Searching and Querying Documents
+
+To search within your documents, view thumbnails and open the full document
+navigate to `http://localhost:1080`. This should take you to the main search
+interface, which will perform a full text search on your indexed documents.
