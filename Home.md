@@ -1,2 +1,2 @@
-# About DocMag
-DocMag (the Document Magnifier - get it?!?) helps you search the myriad of scanned documents you have been accumulating over the years. Using the power of Docker & Elasticsearch, you can run a powerful search engine that let's you convert scanned (image-based) PDFs to searchable text, group documents by letterhead, run fuzzy searches by date and view document metadata.
+# About Facile Search
+Facile Search helps you search the myriad of scanned documents you have been accumulating over the years. Using the power of Docker & Elasticsearch, you can run a powerful search engine that let's you convert scanned (image-based) PDFs to searchable text, group documents by letterhead, run fuzzy searches by date and view document metadata.
